@@ -1,0 +1,30 @@
+# Compiled & build outputs
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+config.properties
+!config.properties.example
+
+# Exported reports & logs
+*.log
+exports/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db

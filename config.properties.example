@@ -1,0 +1,7 @@
+# Copy to config.properties and provide your MySQL credentials.
+# Never commit config.properties with real passwords.
+db.host=localhost
+db.port=3306
+db.name=inventory_management
+db.user=root
+db.password=your_mysql_password_here

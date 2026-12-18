@@ -1,0 +1,68 @@
+package com.inventory.model;
+
+/**
+ * Represents a product supplier.
+ */
+public class Supplier extends BaseEntity {
+    private String name;
+    private String phone;
+    private String email;
+    private String address;
+    private int productCount;
+
+    public Supplier() {
+    }
+
+    public Supplier(int id, String name, String phone, String email, String address) {
+        setId(id);
+        this.name = name;
+        this.phone = phone;
+        this.email = email;
+        this.address = address;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public int getProductCount() {
+        return productCount;
+    }
+
+    public void setProductCount(int productCount) {
+        this.productCount = productCount;
+    }
+
+    @Override
+    public String toString() {
+        return name != null ? name : "";
+    }
+}
