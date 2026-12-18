@@ -28,15 +28,12 @@ A desktop application for managing products, stock, suppliers, and sales.
 - Windows 10/11
 
 ## Run the Application
-
 ```powershell
 .\mvnw.cmd clean package
 java -jar target\SmartInventoryManagement.jar
 ```
-
 ## Developer
-
 **Mithradevi R**
-
-Computer Science and Design  
+Computer Science and Engineering
 Kongu Engineering College
+             
